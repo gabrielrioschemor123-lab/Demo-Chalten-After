@@ -1,0 +1,6 @@
+{
+  "name": "Chaltén After - Carta Digital",
+  "description": "Carta interactiva digital para Chaltén After en Santa Rosa, La Pampa. Diseño Dark Gastro optimizado para dispositivos móviles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
